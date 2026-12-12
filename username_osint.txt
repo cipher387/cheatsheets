@@ -1,6 +1,6 @@
 Username enumeration web apps
 whatsmyname.app
-usersearch.org
+https://usersearch.com/
 Username enumeration command line tools
 Sherlock (https://github.com/sherlock-project/sherlock)
 Maigret (https://github.com/soxoj/maigret/)
