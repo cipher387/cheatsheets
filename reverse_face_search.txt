@@ -1,7 +1,7 @@
 Search engines
 pimeyes.com
 search4faces.com
-usersearch.ai
+https://usersearch.com/
 facecheck.id
 bing.com/images/
 yandex.ru/images

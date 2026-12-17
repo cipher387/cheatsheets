@@ -11,7 +11,7 @@ Gmail account information
 gmail-osint.activetk.jp
 GHunt (https://github.com/mxrch/GHunt)
 Search accounts + data breaches + scam + gmail info
-usersearch.ai
+https://usersearch.com/
 Analysing email headers
 WhatMail (https://github.com/z0m31en7/WhatMail)
 Checking attachments files/links
