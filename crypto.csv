@@ -2,11 +2,13 @@ Regular expressions for searching crypto info in documents
 Bitcoin Transaction Hash [a-fA-F0–9]{64}
 Bitcoin wallet address (bc1|[13])[a-zA-HJ-NP-Z0–9]{25,39}
 Ethereum (and other ERC-20 tokens) wallet address 0x[a-fA-F0–9]{40}$
+Nano (XNO) wallet address (nano|xrb)_[13][13-9a-km-uw-z]{59}
 Universal (all words longer than 20 characters) [a-zA-Z0–9_.-]{20,}
 Blockchain explorers
 3xpl.com
 blockchain.com/explorer
 bitquery.io
+nanexplorer.com
 Wallet labels search
 walletexplorer.com
 walletlabels.xyz
